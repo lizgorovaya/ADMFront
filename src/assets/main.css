@@ -1,0 +1,72 @@
+@import './base.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+#app {
+  max-width: 1400px;
+  margin: 0;
+  /*padding: 2rem;*/
+  font-weight: normal;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: hsl(195, 96%, 37%);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsl(199, 54%, 37%);
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+    place-items: center;
+  }
+
+  #app {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+  }
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* Убираем отступ сверху у всего контента */
+/*.app-container,*/
+/*.container-fluid {*/
+/*  margin-top: 0 !important;*/
+/*  padding-top: 0 !important;*/
+/*}*/
+
+/* Прижимаем navbar к самому верху */
+.navbar {
+  margin-top: 0 !important;
+  padding-top: 10 !important;
+  position: fixed; /* или sticky, если нужно при прокрутке */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Чтобы контент не оказался под navbar */
+main{
+  padding-top: 70px; /* высота твоего navbar */
+}
+
+
+
+
